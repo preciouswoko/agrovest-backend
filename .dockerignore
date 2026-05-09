@@ -1,0 +1,21 @@
+# Build artifacts
+**/bin/
+**/obj/
+**/.vs/
+**/*.user
+
+# Test projects
+**/*.Tests/
+**/*.Test/
+
+# Git
+**/.git
+**/.gitignore
+
+# Logs
+**/logs/
+**/*.log
+
+# IDE
+**/.idea/
+**/.vscode/

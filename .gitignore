@@ -1,0 +1,24 @@
+﻿## Core runtime
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio
+.vs/
+.vscode/
+*.user
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+
+## Environment files
+appsettings.Development.json
+.env
+
+## Logs
+logs/
+*.log
+
+## OS generated
+.DS_Store
+Thumbs.db
